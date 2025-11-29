@@ -1,0 +1,10 @@
+D:\vsRepos\NetKP\NetKP\obj\Debug\NetKP.csproj.AssemblyReference.cache
+D:\vsRepos\NetKP\NetKP\obj\Debug\NetKP.Properties.Resources.resources
+D:\vsRepos\NetKP\NetKP\obj\Debug\NetKP.csproj.GenerateResource.cache
+D:\vsRepos\NetKP\NetKP\obj\Debug\NetKP.csproj.CoreCompileInputs.cache
+D:\vsRepos\NetKP\NetKP\bin\Debug\NetKP.exe.config
+D:\vsRepos\NetKP\NetKP\bin\Debug\NetKP.exe
+D:\vsRepos\NetKP\NetKP\bin\Debug\NetKP.pdb
+D:\vsRepos\NetKP\NetKP\obj\Debug\NetKP.exe
+D:\vsRepos\NetKP\NetKP\obj\Debug\NetKP.pdb
+D:\vsRepos\NetKP\NetKP\obj\Debug\NetKP.Form1.resources
